@@ -1,11 +1,39 @@
- Hey! I'm @RollinggThunder, a dedicated game tester and esports enthusiast with a knack for building and breaking digital worlds!
+# AeroPress Elevate (iOS)
 
-👀 I’m all about game testing and alpha testing, diving deep into games to uncover bugs, polish mechanics, and ensure epic player experiences. I also love creating websites that showcase gaming communities and esports vibes.
+A SwiftUI iOS app concept to improve AeroPress brewing with:
 
-🌱 I’m currently honing my skills in quality assurance for games, mastering the art of spotting glitches and optimizing gameplay before launch.
+- Curated AeroPress recipes.
+- Guided step-by-step brew workflow.
+- Built-in timer for each brew step.
+- Quick controls: start/pause, skip, reset.
 
-💞️ I’m pumped to collaborate on game testing projects, esports initiatives, or website builds for gaming hubs. Got a game or site in the works? Let’s level it up!
-<!---
-RollinggThunder/RollinggThunder is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Project structure
+
+- `AeroPressElevate/Models`: recipe and brew step models.
+- `AeroPressElevate/Data`: starter recipe library.
+- `AeroPressElevate/ViewModels`: brew session timer logic.
+- `AeroPressElevate/Views`: SwiftUI screens and UI components.
+- `AeroPressElevateTests`: example unit tests.
+
+## Getting started
+
+1. Create a new **iOS App** in Xcode named `AeroPressElevate` using **SwiftUI**.
+2. Replace the generated files with the files from this repository.
+3. Ensure the app target name is `AeroPressElevate` so tests import works (`@testable import AeroPressElevate`).
+4. Run on iPhone simulator.
+
+## Releasing this as a real App Store app
+
+If your goal is a shippable app (not just a code scaffold), follow the production checklist in:
+
+- `docs/RELEASE_GUIDE.md`
+
+It covers architecture, persistence, notifications/haptics, QA, CI/CD, TestFlight, and App Store submission steps.
+
+## Next feature ideas
+
+- Custom user recipes (CRUD + persistence via SwiftData/Core Data).
+- Brew history and ratings.
+- Grind and ratio calculator.
+- Haptics + notifications between steps.
+- Apple Watch companion timer.
